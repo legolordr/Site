@@ -1,6 +1,3 @@
 ﻿namespace Site.Data.DTO;
 
-public class ImageDto
-{
-    
-}
+public record ImageDto(string Title,string? Description, string Url);
